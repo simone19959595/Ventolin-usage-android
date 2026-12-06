@@ -1,9 +1,0 @@
-These are visible copies of the hidden .github folder files.
-
-Place them in your repo like this:
-  build-android.yml       -> .github/workflows/build-android.yml
-  build-ios.yml           -> .github/workflows/build.yml   (original iOS workflow)
-  android-smoke-test.sh   -> .github/scripts/android-smoke-test.sh
-
-On GitHub web: Add file > Create new file, type the full path
-(e.g. .github/workflows/build-android.yml) as the name, paste the contents, commit.
